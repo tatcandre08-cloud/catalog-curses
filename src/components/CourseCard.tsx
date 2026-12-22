@@ -51,8 +51,7 @@ export default function CourseCard({
             )}
             <Text style={styles.card__title}>{title}</Text>
             <Text numberOfLines={2}>{description}</Text>
-            <Text>{category}</Text>
-
+            <View style={styles.card__category}>{category}</View>
             {image == null ? (
                 <View style={styles.card__placeholder}>
                     <TextInput placeholder={title[0]}></TextInput>
@@ -134,10 +133,10 @@ const styles = StyleSheet.create({
         color: "green",
     },
     card: {
-        width: "60%",
+        width: "48%",
 
         borderRadius: 12,
-        margin: 50,
+
         shadowOffset: { width: 5, height: 5 },
         shadowColor: "black",
         shadowRadius: 0.1,
@@ -259,5 +258,12 @@ const styles = StyleSheet.create({
         height: 10,
         marginBottom: 3,
         gap: 10,
+    },
+
+    card__category: {
+        height: 45,
+        width: 45,
+        borderRadius: 22.5,
+        borderColor: "#CECBE2",
     },
 });

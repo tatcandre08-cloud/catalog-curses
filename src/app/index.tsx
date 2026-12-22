@@ -4,7 +4,7 @@ import { courses } from "../data/courses";
 
 export default function HomeScreen() {
     return (
-        <ScrollView>
+        <ScrollView contentContainerStyle={styles.block__cards}>
             {courses.map((curse) => (
                 <CourseCard
                     key={curse.id}
@@ -25,7 +25,12 @@ export default function HomeScreen() {
     );
 }
 const styles = StyleSheet.create({
-    container: { flexDirection: "row", flexWrap: "wrap" },
+    block__cards: {
+        flexDirection: "row",
+        flexWrap: "wrap",
+        justifyContent: "center",
+        gap: 10,
+    },
 });
 //     return (
 //         <ScrollView>
