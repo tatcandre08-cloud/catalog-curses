@@ -172,8 +172,8 @@ const styles = StyleSheet.create({
         position: "absolute",
         bottom: 5,
         borderRadius: 5,
-        borderColor: "green",
-        backgroundColor: "green",
+        borderColor: "#7CFC00",
+        backgroundColor: "#7CFC00",
     },
     card__text: {
         fontSize: 5,
@@ -264,6 +264,6 @@ const styles = StyleSheet.create({
         height: 45,
         width: 45,
         borderRadius: 22.5,
-        borderColor: "#CECBE2",
+        backgroundColor: "#CECBE2",
     },
 });
