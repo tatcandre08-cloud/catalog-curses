@@ -202,8 +202,8 @@ const styles = StyleSheet.create({
         width: 77,
         height: 20,
         borderRadius: 7,
-        backgroundColor: "green",
-        borderColor: "green",
+        backgroundColor: "#00FA9A",
+        borderColor: "#00FA9A",
     },
     card__beginnerText: {
         marginLeft: 7,
