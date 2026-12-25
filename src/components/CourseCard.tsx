@@ -261,9 +261,9 @@ const styles = StyleSheet.create({
     },
 
     card__category: {
-        height: 45,
-        width: 45,
-        borderRadius: 22.5,
+        height: 20,
+        width: 57,
+        borderRadius: 10,
         backgroundColor: "#CECBE2",
     },
 });
