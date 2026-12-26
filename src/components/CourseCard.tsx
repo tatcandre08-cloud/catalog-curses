@@ -58,12 +58,16 @@ export default function CourseCard({
                 </View>
             ) : (
                 <View>
+                    <Image source={image} style={styles.card__image} />
                     {isnew === true && (
                         <View style={styles.card__newBadge}>
-                            {<Text style={styles.card__text}>NEW</Text>}
+                            {
+                                <Text style={styles.card__newBadge__text}>
+                                    NEW
+                                </Text>
+                            }
                         </View>
                     )}
-                    <Image source={image} style={styles.card__image} />
                 </View>
             )}
             <View style={styles.container__authorInfos}>
@@ -167,16 +171,19 @@ const styles = StyleSheet.create({
         margin: 20,
     },
     card__newBadge: {
-        width: 15,
-        height: 5,
+        width: 17,
+        height: 9,
         position: "absolute",
-        bottom: 5,
+        justifyContent: "flex-start",
+        alignItems: "flex-start",
         borderRadius: 5,
-        borderColor: "#7CFC00",
-        backgroundColor: "#7CFC00",
+        borderColor: "#7FFF00",
+        backgroundColor: "#7FFF00",
+        paddingLeft: 3,
     },
-    card__text: {
+    card__newBadge__text: {
         fontSize: 5,
+        color: "white",
     },
     card__initials: {
         width: 30,
