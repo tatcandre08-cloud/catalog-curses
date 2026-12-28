@@ -59,6 +59,9 @@ export default function CourseCard({
             ) : (
                 <View>
                     <Image source={image} style={styles.card__image} />
+                    <View style={styles.card__discountBadge}>
+                        {oldprice && <Text>- {Math.round(discount)} %</Text>}
+                    </View>
                     {isnew === true && (
                         <View style={styles.card__newBadge}>
                             {
@@ -116,11 +119,7 @@ export default function CourseCard({
                     )}
                 </View>
             </View>
-            {
-                <View style={styles.card__discountBadge}>
-                    {oldprice && <Text>- {Math.round(discount)} %</Text>}
-                </View>
-            }
+            {}
         </View>
     );
 }
@@ -137,7 +136,9 @@ const styles = StyleSheet.create({
         color: "green",
     },
     card: {
-        width: "48%",
+        maxWidth: "56%",
+        minWidth: "47%",
+        height: "27%",
 
         borderRadius: 12,
 
@@ -165,10 +166,12 @@ const styles = StyleSheet.create({
         fontWeight: "800",
     },
     card__discountBadge: {
-        width: 30,
-
-        height: 30,
-        margin: 20,
+        width: 20,
+        height: 7,
+        position: "absolute",
+        backgroundColor: "red",
+        justifyContent: "flex-end",
+        alignItems: "flex-start",
     },
     card__newBadge: {
         width: 17,

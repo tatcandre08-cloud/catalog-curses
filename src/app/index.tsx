@@ -29,7 +29,7 @@ const styles = StyleSheet.create({
         flexDirection: "row",
         flexWrap: "wrap",
         justifyContent: "center",
-        gap: 10,
+        gap: 5,
     },
 });
 //     return (
